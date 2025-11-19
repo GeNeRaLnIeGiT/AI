@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1763475830 source:c:\users\pawel\desktop\mr”wki c++\mr”wki c++\main.cpp
+	<vector>
+	<set>
+	<cmath>
+	<random>
+	<string>
+	<algorithm>
+	<iostream>
+	<iomanip>
+	<omp.h>
+	<chrono>
+	<atomic>
+
+1763484572 source:c:\users\pawel\desktop\stare mr”wki c++\mr”wki c++\mr”wki c++\mr”wki c++\main.cpp
+	<vector>
+	<set>
+	<cmath>
+	<random>
+	<string>
+	<algorithm>
+	<iostream>
+	<iomanip>
+	<omp.h>
+	<chrono>
+	<atomic>
+
